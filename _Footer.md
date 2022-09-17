@@ -1,0 +1,2 @@
+Global Enterprise Development Associates
+2022

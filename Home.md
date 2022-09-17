@@ -1,6 +1,8 @@
 # Welcome to the Global-Enterprise wiki!
 
-*[Business Rules Development](https://github.com/AionNext/BizVR)
+[Business Development BizDEV](https://github.com/AionNext/BizDev/wiki)
 
-*[Software Development](https://github.com/AionNext/BizCOD)
+* [Decision Development BizVR](https://github.com/AionNext/BizVR/wiki)
+
+* [Software Development BizCOD](https://github.com/AionNext/BizCOD/wiki)
 

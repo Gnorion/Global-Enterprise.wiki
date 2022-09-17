@@ -8,5 +8,5 @@
 
 * [Visual Programming BizViz](https://github.com/AionNext/BizViz/wiki)
 
-[Development Environment REXI BizDEV](https://github.com/AionNext/BizDev/wiki)
+* [Development Environment REXI](https://github.com/AionNext/Rexi/wiki)
 

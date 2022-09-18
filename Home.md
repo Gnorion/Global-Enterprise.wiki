@@ -13,3 +13,6 @@ BizDev consists of three components:
 Rexi is the browser based environment in which BizDev runs
 * [Development Environment REXI](https://github.com/AionNext/Rexi/wiki) 
 
+![image](https://user-images.githubusercontent.com/75703354/190881683-4e835322-0964-47e0-9919-4b7f50353975.png)
+
+

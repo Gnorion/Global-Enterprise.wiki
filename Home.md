@@ -1,12 +1,15 @@
 # Welcome to the Global-Enterprise wiki!
 
-[Business Development BizDEV](https://github.com/AionNext/BizDev/wiki)
+Global Enterprise consists of a suite of development tools (BizDev) and a web based development environment (Rexi)
 
-* [Decision Development BizVR](https://github.com/AionNext/BizVR/wiki)
+BizDev consists of three components:
 
-* [Software Development BizCOD](https://github.com/AionNext/BizCOD/wiki)
+* [Decision Development BizVR](https://github.com/AionNext/BizVR/wiki) Development of rules using decision tables
 
-* [Visual Programming BizViz](https://github.com/AionNext/BizViz/wiki)
+* [Software Development BizCOD](https://github.com/AionNext/BizCOD/wiki) Software development using a programming language
 
-* [Development Environment REXI](https://github.com/AionNext/Rexi/wiki)
+* [Ontology Development BizOnt](https://github.com/AionNext/BizOnt/wiki) Development of the data model and its meaning
+
+Rexi is the browser based environment in which BizDev runs
+* [Development Environment REXI](https://github.com/AionNext/Rexi/wiki) 
 

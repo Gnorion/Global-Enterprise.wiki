@@ -5,7 +5,7 @@ Global Enterprise consists of a suite of development tools (BizDev) and a web ba
 
 [BizDev](https://github.com/AionNext/BizDev/wiki) consists of three components:
 
-* [Decision Development BizVR](https://github.com/AionNext/BizVR/wiki) Development of rules using decision tables
+* [Decision Development BizVR](https://github.com/AionNext/BizVR/wiki) Development of decision  making components using decision tables
 
 * [Software Development BizCOD](https://github.com/AionNext/BizCOD/wiki) Software development using a programming language
 
